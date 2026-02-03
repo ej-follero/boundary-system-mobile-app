@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "BoundaryGrab",
+    "slug": "boundary-grab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "boundarygrab",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.boundarygrab.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "BoundaryGrab needs location to record check-in/check-out and show your route.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "BoundaryGrab uses background location for boundary tracking.",
+        "NSCameraUsageDescription": "Take a photo of your Grab earnings screenshot.",
+        "NSPhotoLibraryUsageDescription": "Select your Grab earnings screenshot."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.boundarygrab.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_API_KEY}"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "BoundaryGrab needs location for check-in and boundary tracking."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select your Grab earnings screenshot.",
+          "cameraPermission": "Take a photo of your Grab earnings."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#22c55e",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

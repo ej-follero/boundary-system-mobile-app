@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+
+# Environment
+.env
+.env.example
+.env.local
+.env.*.local
+
+# Build outputs
+android/build/
+android/app/build/
+android/.gradle/
+ios/build/
+*.jks
+*.p8
+*.p12
+*.keystore
+
+# Metro
+.metro-health-check*
+
+# Logs & cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.cache
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (optional: remove if you share editor config)
+.idea/
+*.swp
+*.swo
+*~
+
+# Supabase (local schema / migrations - do not push)
+supabase/
+
+# EAS / credentials (do not commit secrets)
+*.credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# Testing
+coverage/
+*.lcov
+
+# Misc
+*.log
+.turbo
